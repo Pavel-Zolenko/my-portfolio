@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/my-portfolio/static/css/main.bf143d2e.css",
-    "main.js": "/my-portfolio/static/js/main.beb35530.js",
+    "main.js": "/my-portfolio/static/js/main.3a656251.js",
     "static/media/playstation.jpg": "/my-portfolio/static/media/playstation.86331a08831e8621d72e.jpg",
     "static/media/logo.png": "/my-portfolio/static/media/logo.ad70793e4c039b94706f.png",
     "static/media/cert-goit.jpg": "/my-portfolio/static/media/cert-goit.c945f33ff3cee3e03b24.jpg",
@@ -14,10 +14,10 @@
     "index.html": "/my-portfolio/index.html",
     "static/media/mui.svg": "/my-portfolio/static/media/mui.60a0ece058ff0f20c1815cf138a56e35.svg",
     "main.bf143d2e.css.map": "/my-portfolio/static/css/main.bf143d2e.css.map",
-    "main.beb35530.js.map": "/my-portfolio/static/js/main.beb35530.js.map"
+    "main.3a656251.js.map": "/my-portfolio/static/js/main.3a656251.js.map"
   },
   "entrypoints": [
     "static/css/main.bf143d2e.css",
-    "static/js/main.beb35530.js"
+    "static/js/main.3a656251.js"
   ]
 }
