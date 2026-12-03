@@ -7,6 +7,7 @@ import {
   SiReact,
   SiFramer,
   SiTypescript,
+  SiReactquery,
 } from 'react-icons/si';
 
 import { foodsta, filmoteka, webstudio, phonebook, playstation } from 'images';
@@ -40,7 +41,7 @@ export const projectList = [
     tech: [
       <FaReact size="24" name="React" />,
       <SiJavascript size="24" name="JavaScript" />,
-      <SiRedux size="24" name="JavaScript" />,
+      <SiRedux size="24" name="Redux" />,
       <img src={mui} alt="mui icon" width="24" height="24" />,
     ],
     link: 'https://pavel-zolenko.github.io/my-phonebook',
@@ -55,15 +56,17 @@ export const projectList = [
     id: nanoid(4),
     name: 'Filmoteka',
     tech: [
-      <SiJavascript size="24" name="JavaScript" />,
       <FaReact size="24" name="React" />,
+      <SiTypescript size="24" name="TypeScript" />,
+      <SiFramer size="24" name="Motion" />,
+      <SiReactquery size="24" name="TanStack Query" />,
     ],
-    link: 'https://pavel-zolenko.github.io/goit-react-hw-05-movies_1',
-    github: 'https://github.com/Pavel-Zolenko/goit-react-hw-05-movies_1',
+    link: 'https://pavel-zolenko.github.io/my-movies/',
+    github: 'https://github.com/Pavel-Zolenko/my-movies',
     image: filmoteka,
     descr1: 'Own project: website for searching movies and actors',
     descr2:
-      'Adaptive layout with three breakpoints (480px, 768px, 1280px). Free themoviedb.org API is used as backend. Used libraries: emotions, react-router-dom, react-loader-spinner, axios. Favorites in Library and Photoalbum are persisted using localStorage',
+      'Adaptive design implemented with Tailwind CSS. Free themoviedb.org API is used as backend. Used technologies: React Router, Motion, TanStack Query. Favorites in Library are persisted using localStorage',
     descr3: 'Design: own. Assembly: Create React App',
   },
   {
