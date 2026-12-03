@@ -1,11 +1,11 @@
 {
   "files": {
     "main.css": "/my-portfolio/static/css/main.bf143d2e.css",
-    "main.js": "/my-portfolio/static/js/main.3a656251.js",
+    "main.js": "/my-portfolio/static/js/main.edb793e9.js",
     "static/media/playstation.jpg": "/my-portfolio/static/media/playstation.86331a08831e8621d72e.jpg",
     "static/media/logo.png": "/my-portfolio/static/media/logo.ad70793e4c039b94706f.png",
+    "static/media/filmoteka.jpg": "/my-portfolio/static/media/filmoteka.02331434868e12f33092.jpg",
     "static/media/cert-goit.jpg": "/my-portfolio/static/media/cert-goit.c945f33ff3cee3e03b24.jpg",
-    "static/media/filmoteka.jpg": "/my-portfolio/static/media/filmoteka.fd4df397bcd642125c54.jpg",
     "static/media/zustand.svg": "/my-portfolio/static/media/zustand.95f0a1a4ce71fe5de098e99ff2316e38.svg",
     "static/media/foodsta.jpg": "/my-portfolio/static/media/foodsta.30e717690c3536aa8dd8.jpg",
     "static/media/webstudio.jpg": "/my-portfolio/static/media/webstudio.74811e2baa626ccf9578.jpg",
@@ -14,10 +14,10 @@
     "index.html": "/my-portfolio/index.html",
     "static/media/mui.svg": "/my-portfolio/static/media/mui.60a0ece058ff0f20c1815cf138a56e35.svg",
     "main.bf143d2e.css.map": "/my-portfolio/static/css/main.bf143d2e.css.map",
-    "main.3a656251.js.map": "/my-portfolio/static/js/main.3a656251.js.map"
+    "main.edb793e9.js.map": "/my-portfolio/static/js/main.edb793e9.js.map"
   },
   "entrypoints": [
     "static/css/main.bf143d2e.css",
-    "static/js/main.3a656251.js"
+    "static/js/main.edb793e9.js"
   ]
 }
